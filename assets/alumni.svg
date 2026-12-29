@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="180" viewBox="0 0 480 180" role="img" aria-label="Alumni Hub: Profiles · posts · role-based access">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#101727"/><stop offset="1" stop-color="#1a1c32"/></linearGradient></defs>
+<rect x="1" y="1" rx="15" width="478" height="178" fill="url(#g)" stroke="#384158" stroke-width="2"/>
+<rect x="1" y="17" width="4" height="145" rx="2" fill="#c3b9ff"/>
+<g transform="translate(386 34) scale(1.06)" fill="none" stroke="#c3b9ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"><circle cx='32' cy='15' r='10'/><path d='M13 52v-9q0-12 19-12t19 12v9M4 29q10-12 19 0M41 29q10-12 19 0'/></g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif"><text x="22" y="31" font-size="13" font-weight="700" letter-spacing="2" fill="#c3b9ff">COMMUNITY PLATFORM</text>
+<text x="22" y="67" font-size="29" font-weight="750" fill="#f1f5ff">Alumni Hub</text>
+<text x="22" y="94" font-size="15.5" fill="#b4c0d7">Profiles · posts · role-based access</text>
+<path d="M22 117H458" stroke="#333a53"/>
+<text x="22" y="145" fill="#9caac5" font-size="14">Node / Express / MongoDB</text>
+<text x="456" y="146" fill="#c3b9ff" font-size="15" text-anchor="end">↗</text></g></svg>

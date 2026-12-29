@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="180" viewBox="0 0 480 180" role="img" aria-label="AlgoGurukul: Code execution · AI guidance">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#101727"/><stop offset="1" stop-color="#1a1c32"/></linearGradient></defs>
+<rect x="1" y="1" rx="15" width="478" height="178" fill="url(#g)" stroke="#384158" stroke-width="2"/>
+<rect x="1" y="17" width="4" height="145" rx="2" fill="#5ce0f3"/>
+<g transform="translate(386 34) scale(1.06)" fill="none" stroke="#5ce0f3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"><path d='M20 11 7 24l13 13m24-26 13 13-13 13M36 6 28 42'/></g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif"><text x="22" y="31" font-size="13" font-weight="700" letter-spacing="2" fill="#5ce0f3">CODING PLATFORM</text>
+<text x="22" y="67" font-size="29" font-weight="750" fill="#f1f5ff">AlgoGurukul</text>
+<text x="22" y="94" font-size="15.5" fill="#b4c0d7">Code execution · AI guidance</text>
+<path d="M22 117H458" stroke="#333a53"/>
+<text x="22" y="145" fill="#9caac5" font-size="14">React / Node / Redis / Judge0</text>
+<text x="456" y="146" fill="#5ce0f3" font-size="15" text-anchor="end">↗</text></g></svg>

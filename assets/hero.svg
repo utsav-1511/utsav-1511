@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">Utsav Kushwaha — Full-stack developer</title><desc id="desc">A midnight-blue developer workspace with a glowing network connecting client, API and data layers.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080c18"/><stop offset="1" stop-color="#16152e"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#38e8ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#7367ee" stop-opacity=".25"/><stop offset="1" stop-color="#7367ee" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M27 0H0V27" fill="none" stroke="#9abafa" stroke-opacity=".055"/></pattern>
+</defs>
+<rect x="1" y="1" width="998" height="298" rx="22" fill="url(#bg)" stroke="#343756" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="296" rx="21" fill="url(#grid)"/>
+<ellipse cx="825" cy="152" rx="176" ry="145" fill="url(#glow)"/>
+<path d="M30 47H970" stroke="#31354f"/>
+<g fill="#ff777e"><circle cx="31" cy="25" r="5"/></g><circle cx="48" cy="25" r="5" fill="#facc73"/><circle cx="65" cy="25" r="5" fill="#49e0b1"/>
+<text x="83" y="30" fill="#9aa9c6" font-family="monospace" font-size="14">utsav-1511 / developer.workspace</text>
+<text x="953" y="30" text-anchor="end" fill="#71e1da" font-family="monospace" font-size="12">● AVAILABLE TO BUILD</text>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="36" y="92" fill="#67e8f9" font-size="16" font-weight="700" letter-spacing="3">HELLO, WORLD.</text>
+<text x="33" y="150" font-size="57" font-weight="800" letter-spacing="-2" fill="#f1f5ff">Utsav Kushwaha<tspan fill="#a78bfa">.</tspan></text>
+<text x="36" y="187" fill="#c2cdeb" font-size="22" font-weight="500">Full-stack developer · Backend enthusiast</text>
+<text x="36" y="223" fill="#8f9cbb" font-size="16">Building products, real-time systems and interactive experiences.</text>
+</g>
+<g font-family="monospace" font-size="13">
+<rect x="36" y="247" rx="12" width="179" height="26" fill="#132f3d" stroke="#234853"/><text x="125.5" y="265" fill="#7ae7ef" text-anchor="middle">DESIGN → BUILD</text>
+<rect x="225" y="247" rx="12" width="161" height="26" fill="#29203d" stroke="#463575"/><text x="305.5" y="265" fill="#c5b5ff" text-anchor="middle">LEARN → ITERATE</text>
+</g>
+<g transform="translate(740 79)" font-family="monospace" font-size="13" text-anchor="middle">
+<path d="M58 35H167V91H104V144H58" stroke="#454775" stroke-width="1.6" fill="none" stroke-dasharray="4 5"/>
+<path d="M58 35H167V91H104V144H58" stroke="url(#accent)" stroke-width="2" fill="none" stroke-dasharray="20 250"><animate attributeName="stroke-dashoffset" values="275;0;-275" dur="5s" repeatCount="indefinite"/></path>
+<rect x="0" y="12" rx="9" width="116" height="46" fill="#132938" stroke="#3cc8df"/><text x="58" y="40" fill="#80eaff">CLIENT</text>
+<rect x="109" y="69" rx="9" width="116" height="46" fill="#251e42" stroke="#a78bfa"/><text x="167" y="97" fill="#d4c5ff">API</text>
+<rect x="0" y="121" rx="9" width="116" height="46" fill="#132938" stroke="#3cc8df"/><text x="58" y="149" fill="#80eaff">DATA</text>
+<circle cx="167" cy="35" r="4" fill="#6ff7ff"><animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/></circle>
+<text x="112" y="195" font-size="11" fill="#9aa9c6" letter-spacing="1">THINK IN SYSTEMS</text>
+</g>
+</svg>

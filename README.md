@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="https://github.com/utsav-1511?tab=repositories"><img alt="Explore repositories" src="https://img.shields.io/badge/Explore%20repositories-101727?style=for-the-badge&amp;logo=github&amp;logoColor=67e8f9"/></a>
-  <a href="https://ivaplay.com"><img alt="Freelance web project: IvaPlay" src="https://img.shields.io/badge/Freelance%20work-IvaPlay-29203d?style=for-the-badge&amp;logo=vercel&amp;logoColor=c5b5ff"/></a>
+  <a href="https://www.linkedin.com/in/utsav-kushwaha/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-203450?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/></a>
+  <a href="https://ivaplay.com"><img alt="Freelance web project: IvaPlay" src="https://img.shields.io/badge/Freelance%20work-IvaPlay-29203d?style=for-the-badge"/></a>
 </p>
 
 ## The developer behind the code
@@ -50,12 +51,7 @@ I enjoy turning ideas into usable products — from designing APIs and data mode
 
 ## GitHub activity
 
-<p align="center">
-  <a href="https://github.com/utsav-1511?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api?username=utsav-1511&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=101727&amp;title_color=67e8f9&amp;text_color=c2cdeb&amp;icon_color=a78bfa" width="48%" alt="GitHub public activity statistics"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=utsav-1511&amp;layout=compact&amp;hide_border=true&amp;bg_color=101727&amp;title_color=67e8f9&amp;text_color=c2cdeb" width="43%" alt="Languages in public repositories"/>
-  </a>
-</p>
+Recent contribution history · [Explore my public repositories](https://github.com/utsav-1511?tab=repositories)
 
 <p align="center">
   <a href="https://github.com/utsav-1511">
